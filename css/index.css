@@ -1,0 +1,189 @@
+/* BODY */
+
+body{
+    background-color: #560B18;
+}
+
+
+/* MAIN */
+
+/* HERO */
+
+section.hero{
+  width: 100%;
+  min-height: 80vh; /* cumple el "al menos 80%" pedido en la consigna */
+  background-image: linear-gradient(rgba(44, 24, 16, 0.55), rgba(44, 24, 16, 0.55)),
+    url('../assets/imagenes/wallpaper.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+  gap: 1.2rem;
+}
+
+h1.titulo{
+    color: #d3c5ba;
+    padding: 0%;
+    margin: 0%;
+    text-align: center;
+    font-family: "Italianno", "Times New Roman";
+    font-size: 90px;
+}
+
+
+h5.intro{
+    color: #F2D9A0;
+    text-align: justify;
+    margin: 1%;
+    text-align: center;
+}
+
+p.intro{
+    color: #F2D9A0;
+    max-width: 26vw;
+    text-decoration: solid;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 3vh;
+    margin-top: 1%;
+    
+}
+
+
+/* PREGUNTAS */
+
+div.preguntas{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+
+h2.titulo{
+    color: #F2D9A0;
+    text-align: center;
+    font-family: "Italianno", "Times New Roman";
+    font-size: 10vh;
+    
+}
+
+h3.subtitulo{
+    color: #D07876;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    font-size: 40px;
+    text-decoration: underline;
+    margin: 15px;
+
+}
+
+p.intro-2{
+    color: #F2E5C6;
+    font-size: 2vw;
+    text-decoration: solid;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    max-width: 40vw;
+    margin: 2% auto;
+
+}
+
+h6.intro{
+    color: #A14D55;
+    text-align: center;
+}
+
+
+ul.intro{
+    padding: 3%;
+    text-align: center;
+    color: #F2D9A0;
+    list-style: none;
+    font-size: 1.5vw;
+    margin-top: -40px;
+}
+
+
+/* TARJETAS */
+
+section.tarjetas{
+    display: flex;
+    justify-content: center;
+    align-items: stretch;  
+    gap: 20px;
+    flex-wrap: nowrap;
+    margin: 2%;
+}
+
+/* tarjeta sobre mi y weekly-post */
+
+h3.sobre-mi, h3.weekly-post{
+    font-family: "Italianno", 'Times New Roman', Times, serif;
+    color: #3B010B;
+    text-decoration: underline;
+    text-align: center;
+    font-size: 48px;
+}
+
+figcaption.foto-autora, figcaption.foto-wip{
+    font-family: 'Times New Roman', Times, serif;
+    color: #3B010B;
+    text-align: center;
+}
+
+/* tarjeta sobre mi */
+
+section.sobre-mi{
+    background-color: #f2e5c6a6;
+    border: 2px inset #d3c5ba2f;
+    border-radius: 4%;
+    padding: 31px;
+    width: 40%;
+    margin: 2%;
+}
+
+figure.foto-autora{   
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+ul.sobre-mi{
+    list-style: kannada;
+    font-family: 'Times New Roman', Times, serif;
+    color: #560B18;
+    margin-left: 58px;
+    margin-top: 5px;
+    font-size: 20px;
+}
+
+
+/* tarjeta de wip semanal */
+
+section.weekly-post{
+    background-color: #f2e5c6a6;
+    border: 2px inset #d3c5ba2f;
+    border-radius: 4%;
+    padding: 31px;
+    width: 40%;
+    margin: 2%;
+}
+
+p.weekly-post{
+    font-family: 'Times New Roman', Times, serif;
+    color: #560B18;
+    font-size: 22px;
+    margin: 4%;
+}
+
+figure.foto-wip{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}

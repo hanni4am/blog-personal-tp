@@ -1,0 +1,150 @@
+/* css sección tienda */
+
+/* BODY */
+
+ main{
+    background-color: #fffbefde
+ }
+
+ /* MAIN */
+/* INSTRUCCIONES */
+
+section.pedidos{
+    padding: 5PX;
+    border: 5px inset #703337;
+}
+
+h2.titulo-pedido{
+    color: #560B18;
+    text-align: center;
+    font-family: "Italianno", "Times New Roman";
+    font-size: 100px;
+    margin-bottom: -30PX;
+}
+
+h3.aclaraciones {
+    color: #75162D;
+    font-size: 35px;
+    text-decoration: underline;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 5PX;
+    text-align: center;
+}
+
+ul.aclaraciones{
+    color: #75162D;
+    font-size: 25px;
+    font-family: 'Times New Roman', Times, serif;
+    margin-left: 46PX;
+    list-style: kannada;
+    padding: 12px;
+}
+
+/* FORMULARIO */
+
+section.formulario{
+    background-image: url(../assets/imagenes/wallpaper-2.jpg);
+    padding: 5PX;
+    margin: 3PX;
+}
+
+h3.formulario{
+    font-family: "Italianno", "Times New Roman";
+    font-size: 100px;
+    color: #560B18;
+    text-decoration: underline;
+    text-align: center;
+    margin: -5PX;
+}
+
+h4.formulario{
+    font-size: 30px;
+    color: #703337;
+    text-decoration: underline;
+    padding: 2PX;
+    margin: 1PX;
+    text-align: center;
+    background-color: #70333731;
+
+}
+
+form{
+    border: 2px;
+    padding: 2PX;
+    margin: 1PX;
+    display: flex;
+    flex-direction: column;
+    padding: 5px;
+    align-items: center;
+}
+
+input, select{
+    font-size: 25px;
+    color: #703337;
+    text-decoration: underline;
+    padding: 3PX;
+    margin: 1PX;
+    text-align: center;
+    margin-top: 5PX;
+    margin-bottom: 5PX;
+}
+
+legend{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    margin-left: 5PX;
+    float: left;
+    padding: 0 0 8px;
+    margin: 0;
+    color: #3B010B;
+    font-weight: bold;
+    text-align: center;
+}
+
+fieldset{
+    background-color: #d0777694;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 5px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 12px;
+    border: #F8C0A1;
+    padding: 22px;
+    gap: 11px;   
+    margin: 15px;
+}
+
+label{
+    margin-top: 2PX;
+    color: #75162D;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 30px;
+    text-align: center;
+    margin: 15px;
+}
+
+div.botones{
+    display: flex;
+}
+
+.boton{
+    display: flex;
+    padding: 5px;
+    background-color: #F8C0A1;
+    color: #FFFBEF;
+    text-decoration: none;
+    border-radius: 6px;
+    font-family: "EmilysCandy", Helvetica, sans-serif;
+    margin: 5px;
+    transition: all 0.3s ease;
+    align-items: center;
+    flex-direction: row;
+    justify-content: center;
+    font-size: 25px;
+    border: #D07876;
+}
+
+.boton:hover {
+    background-color: #A14D55;
+    transform: scale(1.1);
+}
