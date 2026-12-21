@@ -33,6 +33,8 @@
                     <li><a href="https://www.corazondemelon.es/s3/profile/Hanni4am"> CDM </a> </li>
                     <li><a href="index.html"> Home </a></li>
                     <li><a href="galeria.html"> Galería </a></li>
+                    <li><a href="index.html#preguntas"> Q&A </a></li>
+                    <li><a href="index.html#tarjetas"> Extra </a></li>
                 </ul>
              </nav>
         </section>
@@ -62,13 +64,13 @@
             <h3 class="formulario"> Formulario </h3>
             <form action="pedido" method="get">
                  <label for="nombre"> Tu nombre: </label>
-                 <input type="text" name="nombre" id="nombre"> 
+                 <input type="text" name="nombre" id="nombre" required> 
 
                  <label for="numero"> Tu número: </label>
-                 <input type="tel" name="numero" name="numero" id="numero">
+                 <input type="tel" name="numero" name="numero" id="numero" required>
 
                 <label for="detalles"> ¿Qué tipo de pedido querés hacer? Elegí el más cercano a tu idea. </label>
-                <select id="detalles" name="detalles">
+                <select id="detalles" name="detalles" required>
                     <option value="amigurumi"> Amigurumi </option>
                     <option value="manta"> Manta </option>
                     <option value="bolso"> Bolso/Néceser </option>
@@ -118,11 +120,11 @@
                 </fieldset> 
 
                 <label for="fecha-entrega"> Fecha para cuando lo necesitas: 
-                    <input type="date" name="fecha-entrega" value="fecha-entrega" id="fecha-entrega">
+                    <input type="date" name="fecha-entrega" value="fecha-entrega" id="fecha-entrega" requried>
                 </label>
             
                 <label for="comentarios">Descripción detallada sobre el pedido.</label>
-                <textarea id="comentarios" name="comentarios" rows="10" cols="40" placeholder="Escribí acá..."></textarea>
+                <textarea id="comentarios" name="comentarios" rows="10" cols="40" required placeholder="Escribí acá..."></textarea>
 
                 <div class="botones">
                     <button class="boton" type="submit"> Hacer pedido </button>

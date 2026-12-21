@@ -56,10 +56,16 @@ p.intro{
 
 /* PREGUNTAS */
 
+section.preguntas{
+    margin-bottom: 20px;
+
+}
+
 div.preguntas{
     display: flex;
     align-items: center;
     justify-content: space-around;
+    flex-wrap: wrap;
 }
 
 
@@ -83,7 +89,7 @@ h3.subtitulo{
 
 p.intro-2{
     color: #F2E5C6;
-    font-size: 2vw;
+    font-size: 35px;
     text-decoration: solid;
     text-align: center;
     font-family: 'Times New Roman', Times, serif;
@@ -110,7 +116,7 @@ ul.intro{
 
 /* TARJETAS */
 
-section.tarjetas{
+div.tarjetas{
     display: flex;
     justify-content: center;
     align-items: stretch;  
@@ -144,6 +150,7 @@ section.sobre-mi{
     padding: 31px;
     width: 40%;
     margin: 2%;
+    box-shadow: 0 4px 12px #F2E5C6(0, 0, 0, 0.7);
 }
 
 figure.foto-autora{   

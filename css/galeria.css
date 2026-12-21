@@ -48,10 +48,11 @@ div.galeria {
   grid-template-columns: repeat(3, 1fr); 
   gap: 215px;                             
   justify-items: center;                  
-  max-width: 1400px;                     
-  margin: 0 auto;                        
+  max-width: 1080px;
+  margin: 0 auto;
   padding: 0 16px;
   margin-bottom: 260px;
+  column-gap: 80px;
 }
 
 
