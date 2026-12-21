@@ -1,78 +1,109 @@
 /* GALERIA */
+/* BODY */
+
+body.galeria{
+  background-color: #E6E2CA ;
+}
+
 
 /* INTRODUCCION */
 
 section.intro-galeria{
-    background-color: #f4c77e2a;
     padding: 1%;
-    margin: 3%;
+    margin: 2%;
 }
 
 h2.titulo-galeria{
-    color: #F8C0A1;
-    margin: 5%;
+    color:#A14F4B;
     text-decoration: solid;
     font-family: "Italianno", 'Times New Roman', Times, serif;
-    font-size: 25px;
+    font-size: 97px;
     text-align: center;
-    margin: 1%;
+    margin: -1%;
 }
 
-p.galeria{
-  color: #F8C0A1;
-  font-size: 10px;
-  text-align: center;
-  margin: 5%;
+h3.galeria{
+    color: #662F2E;
+    font-size: 18px;
+    text-align: center;
+    margin: 0%;
+    margin-top: 1%;
+    text-decoration: underline;
 
 }
 
 /* sección galeria */
 
 section.galeria{
-    display: flex;
-    background-color: #f4c77e2a;
-    padding: 16px;
-    flex-wrap: wrap;
-    justify-content: flex-end;
+  max-width: var(--max-width);
+  margin: -30px auto;
+  padding: 15px;
+  margin-right: 300px;
+
 
 }
+
+div.galeria {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 215px;                             
+  justify-items: center;                  
+  max-width: 1400px;                     
+  margin: 0 auto;                        
+  padding: 0 16px;
+  margin-bottom: 260px;
+}
+
 
 figure.galeria{
   margin: 0;                 
   width: 100%;
-  max-width: 320px;
+  max-width: none;
   text-align: center;
-
-}
-
-
-figcaption.galeria{
-  font-family: "EmilysCandy", 'Times New Roman', Times, serif;
-  color: #581F00;
-  font-size: 4vw;
-  padding: 3%;
-}
-
-section.galeria {
-  max-width: var(--max-width);
-  margin: 0 auto;
-  padding: 1rem 2rem 3rem;
-}
-
-.gallery {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.8rem;
-}
-
-figure.galeria {
   flex: 1 1 220px;
   height: 220px;
   object-fit: cover;
   border-radius: 8px;
   transition: transform 0.3s;
+
 }
 
 figure.galeria:hover {
   transform: scale(1.03);
+}
+
+figcaption.galeria{
+  font-family: "EmilysCandy", 'Times New Roman', Times, serif;
+  color: #581F00;
+  font-size: 20px;
+  padding: 3%;
+  margin-top: -13px;
+}
+
+img.galeria{
+    width: 400px;
+    height: 400px;
+    padding: 5px;
+}
+
+.boton-tienda{
+  display: flex;
+  padding: 5px;
+  background-color: #a27b76a9;
+  color: #f3ece6;
+  text-decoration: none;
+  border-radius: 6px;
+  font-family: "EmilysCandy", Helvetica, sans-serif;
+  margin: 32px auto;
+  transition: all 0.3s ease;
+  align-items: center;
+  flex-direction: row;
+  justify-content: center;
+  font-size: 25px;
+  width: fit-content;
+}
+
+.boton-tienda:hover {
+    background-color: #bfa29a;
+    transform: scale(1.1);
 }
